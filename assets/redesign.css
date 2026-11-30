@@ -23,3 +23,14 @@ html{scroll-padding-top:95px}body{background:#f4f7fc;color:#14213d;font-family:'
 @media(max-width:900px){.hero{min-height:auto;padding:135px 0 90px}.hero-grid,.flulia-layout{grid-template-columns:minmax(0,1fr)!important}.hero-art{min-height:390px}.flulia-stage{max-width:720px}.agent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-links{background:#fff;border:1px solid #e0e6f4}.nav-links a{color:#27375e}}
 @media(max-width:600px){.wrap{width:calc(100% - 28px)}section{padding:72px 0}.hero{padding:115px 0 74px}.hero h1{font-size:clamp(48px,12vw,66px)}.hero .lead,.flulia-feature p{font-size:16px}.hero-art{min-height:270px;margin:28px 4px 0}.hero-window{border-width:5px;border-radius:17px}.hero-chip{padding:7px 10px;column-gap:6px}.hero-chip strong{font-size:10px}.hero-chip small{font-size:9px}.chip-ai{top:-16px;right:-3px}.chip-flow{bottom:-18px;left:-8px}.mini-bot{width:32px;height:32px}.mini-bot b{width:23px;height:16px;font-size:14px}.flulia-feature h2{font-size:clamp(43px,11vw,62px)}.flulia-stage{padding:23px 0 45px}.stage-label{top:0;right:0;font-size:10px}.mascot-bubble{left:0;bottom:0}.agent-grid,.product-grid{grid-template-columns:minmax(0,1fr)!important}.agent-card{min-height:0;padding:24px}.product-cover{height:180px}.footer-inner{text-align:center}.nav-inner{padding:0 11px}.nav-open .nav-links{background:#fff!important}}
 @media(prefers-reduced-motion:reduce){.hero-chip,.agent-mascot{animation:none!important;transition:none!important}}
+/* Override legacy ordering and reveal rules from the original page. */
+main{display:block!important}.reveal{opacity:1!important;transform:none!important}
+.section-kicker:before{width:11px;height:11px;background:#ffb42c;box-shadow:0 0 0 5px rgba(255,185,54,.16)}
+.hero .eyebrow{border-color:#ffe0a2;background:#fff9ea;color:#745019}
+.hero .eyebrow:before{background:#ffbb35;box-shadow:0 0 0 5px rgba(255,187,53,.17)}
+.hero-proof span:before{background:#fff0c8;color:#8b5704}
+.agents-section .agent-pill{background:#fff1cd;color:#755014}
+.agent-more:hover,.text-link:hover{color:#e6a530}
+.brand-service{background:linear-gradient(145deg,#fff8e9,#fff)!important;border-color:#f5d992!important}
+.brand-service .num{color:#a76a0c}
+.brand-service:after{background:#ffc857}
