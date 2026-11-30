@@ -34,3 +34,7 @@ main{display:block!important}.reveal{opacity:1!important;transform:none!importan
 .brand-service{background:linear-gradient(145deg,#fff8e9,#fff)!important;border-color:#f5d992!important}
 .brand-service .num{color:#a76a0c}
 .brand-service:after{background:#ffc857}
+/* Keep the sticky navigation legible over every section in light mode. */
+html:not([data-theme=dark]) .nav.scrolled .nav-inner{background:rgba(255,255,255,.97);border-color:#dbe3f1;box-shadow:0 12px 35px rgba(27,45,95,.12)}
+html:not([data-theme=dark]) .nav.scrolled .brand,html:not([data-theme=dark]) .nav.scrolled .nav-links a:not(.nav-cta){color:#24355f}
+@media(max-width:980px){html:not([data-theme=dark]) .nav-links{background:#fff}html:not([data-theme=dark]) .nav-links a:not(.nav-cta){color:#24355f}}
