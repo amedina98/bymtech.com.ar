@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">ByM Tech</title>
+  <defs>
+    <linearGradient id="bym-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59a8f4"/>
+      <stop offset="0.52" stop-color="#3d88e8"/>
+      <stop offset="1" stop-color="#255fc7"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bym-blue)" stroke="#1c4d9f" stroke-width="1" stroke-linejoin="round" d="M35 7 61 22v28L36 65 11 50V22Z"/>
+  <path fill="#fff" stroke="#fff" stroke-width=".45" stroke-linejoin="round" d="M34 15 39 16 40 18 44 19 54 26 53 37 36 47 30 45 30 49 35 52 49 45 49 49 47 51 41 53 36 57 26 51 26 39 30 37 32 41 37 42 50 34 50 27 38 21 37 19 34 19 33 21 21 27 21 32 24 32 30 27 37 25 45 30 45 34 37 29 34 29 33 31 21 37 21 48 17 46 17 26Z"/>
+  <path fill="#f8ce3b" d="M52 42 61 45v5L50 56 49 44 51 44Z"/>
+</svg>

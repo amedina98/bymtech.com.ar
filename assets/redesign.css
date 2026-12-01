@@ -64,4 +64,10 @@ html[data-theme=dark] .brand-emblem{border-color:rgba(105,139,220,.65);backgroun
 @media(prefers-reduced-motion:reduce){.scene-glow,.scene-orbit,.brand-emblem,.brand-emblem:before,.scene-spark,.scene-node{animation:none!important}.brand-depth,.brand-emblem{transition:none!important}}
 .nav-inner{gap:17px}.nav-links{margin-left:auto;gap:3px}.nav-links a:not(.nav-cta){display:inline-flex;align-items:center;min-height:39px;padding:8px 11px;border-radius:10px;white-space:nowrap;transition:background .2s,color .2s}.nav-links a:not(.nav-cta):hover,.nav-links a:not(.nav-cta):focus-visible{background:rgba(78,100,226,.1)}.nav-links .nav-cta{margin-left:9px;padding:11px 18px;background:#ffca64;color:#1c2b4b!important;font-weight:800;white-space:nowrap;box-shadow:0 6px 16px rgba(245,174,49,.16)}.nav-links .nav-cta:hover{background:#ffbb40;color:#1c2b4b!important}.theme-toggle{margin-left:0;margin-right:0}
 .nav-inner .nav-links{margin-left:0}
+.brand-vector{position:relative;z-index:1;display:block;width:77%;height:77%;overflow:visible;filter:drop-shadow(0 18px 13px rgba(32,59,151,.22))}
+.vector-piece{transform-box:fill-box;transform-origin:center;transition:transform .65s cubic-bezier(.2,.8,.2,1),filter .65s ease}
+.brand-scene:hover .vector-shell,.brand-scene.is-active .vector-shell{transform:translate(-9px,5px) rotate(-5deg)}
+.brand-scene:hover .vector-ribbon,.brand-scene.is-active .vector-ribbon{transform:translate(5px,-8px) rotate(4deg);filter:drop-shadow(0 5px 5px rgba(12,44,112,.25))}
+.brand-scene:hover .vector-accent,.brand-scene.is-active .vector-accent{transform:translate(13px,5px) rotate(13deg);filter:drop-shadow(0 0 7px rgba(255,195,59,.8))}
+@media(prefers-reduced-motion:reduce){.vector-piece{transition:none!important}.brand-scene:hover .vector-piece,.brand-scene.is-active .vector-piece{transform:none!important}}
 @media(max-width:980px){.nav-inner{gap:8px}.theme-toggle{margin-left:auto}.nav-links{margin-left:0;gap:4px}.nav-links a:not(.nav-cta){display:block;min-height:0;padding:13px 14px}.nav-links .nav-cta{margin:5px 0 0}}
